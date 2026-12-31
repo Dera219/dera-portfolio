@@ -120,7 +120,9 @@ footer { margin-top: 44px; font: 12px/1.7 var(--mono); color: var(--muted); }
 <div class="tape" aria-label="Ticker">
   <div class="tape-track mono">
     <span><b>CUP</b> 5/1969 <span class="up">▲</span></span>
-    <span><b>TESTS</b> 2,016 <span class="up">▲</span></span>
+    <span><b>LOBLINT</b> 9.06M MSG/S <span class="up">▲</span></span>
+    <span><b>GRAMMARDIFF</b> 30/32 CTRL CAUGHT <span class="up">▲</span></span>
+    <span><b>TESTS</b> 2,041 <span class="up">▲</span></span>
     <span><b>CRUCIBLE</b> 9/9 KILLED <span class="down">▼</span></span>
     <span><b>AEP</b> 3 GAPS CONFIRMED <span class="up">▲</span></span>
     <span><b>TRADEDESK</b> 0 UNAUTHORIZED <span class="up">▲</span></span>
@@ -129,7 +131,9 @@ footer { margin-top: 44px; font: 12px/1.7 var(--mono); color: var(--muted); }
     <span><b>BDB27</b> OPEN <span class="amber">●</span></span>
     <span><b>GPA</b> 3.5</span>
     <span class="tape-dup" aria-hidden="true"><b>CUP</b> 5/1969 <span class="up">▲</span></span>
-    <span class="tape-dup" aria-hidden="true"><b>TESTS</b> 2,016 <span class="up">▲</span></span>
+    <span class="tape-dup" aria-hidden="true"><b>LOBLINT</b> 9.06M MSG/S <span class="up">▲</span></span>
+    <span class="tape-dup" aria-hidden="true"><b>GRAMMARDIFF</b> 30/32 CTRL CAUGHT <span class="up">▲</span></span>
+    <span class="tape-dup" aria-hidden="true"><b>TESTS</b> 2,041 <span class="up">▲</span></span>
     <span class="tape-dup" aria-hidden="true"><b>CRUCIBLE</b> 9/9 KILLED <span class="down">▼</span></span>
     <span class="tape-dup" aria-hidden="true"><b>AEP</b> 3 GAPS CONFIRMED <span class="up">▲</span></span>
     <span class="tape-dup" aria-hidden="true"><b>TRADEDESK</b> 0 UNAUTHORIZED <span class="up">▲</span></span>
@@ -186,6 +190,32 @@ footer { margin-top: 44px; font: 12px/1.7 var(--mono); color: var(--muted); }
           <dt>tests</dt><dd>410</dd>
           <dt>source</dt><dd><a href="https://github.com/Dera219/crucible">github.com/Dera219/crucible</a></dd>
           <dt>settled</dt><dd>Nov 2026</dd>
+        </dl>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="sym">LOBLINT</span><span class="claim">9.06M L3 events/sec, 0 false CLOB alarms</span><span class="px up">1.00 ▲</span><span class="act"></span></summary>
+      <div class="evidence">
+        <p>Zero-allocation C++20 and Python L2/L3 order-book verifier, pessimistic tail-cancel passive phantom-fill estimator, and idempotent gap-fenced Parquet and hftbacktest v2 sanitizer. Streams 64-byte cache-aligned fixed-point events through an open-addressed Fibonacci-hashed order slab across 12 microstructure invariants (LOB001 to LOB012), passing 15 live Polymarket binary pairs and 4 Hyperliquid perpetual books with 0 false positives while catching 12 of 12 planted feed defects.</p>
+        <dl>
+          <dt>stack</dt><dd>C++20, Python, NumPy, PyArrow</dd>
+          <dt>tests</dt><dd>5</dd>
+          <dt>source</dt><dd><a href="https://github.com/Dera219/loblint">github.com/Dera219/loblint</a> · <a href="https://pypi.org/project/loblint/">pypi.org/project/loblint</a></dd>
+          <dt>settled</dt><dd>Dec 2026</dd>
+        </dl>
+      </div>
+    </details>
+
+    <details>
+      <summary><span class="sym">GRAMMARDIFF</span><span class="claim">Caught 30/32 control bytes in XGrammar 0.2.9</span><span class="px up">1.00 ▲</span><span class="act"></span></summary>
+      <div class="evidence">
+        <p>Zero-PyTorch differential verifier and Zeller ddmin JSON-Schema shrinker for XGrammar and LLGuidance over DLPack int32 token bitmasks. Factoring out canonical-BPE fast-forward sub-tokens cleared 11 clean control schemas with 0 false positives while catching XGrammar 0.2.9 blocking backslash escapes on bounded strings, unmasking 30 of 32 raw ASCII control bytes, and silently dropping minLength and maxLength beside pattern under strict_mode=True.</p>
+        <dl>
+          <dt>stack</dt><dd>Python, NumPy, DLPack, XGrammar, LLGuidance</dd>
+          <dt>tests</dt><dd>20</dd>
+          <dt>source</dt><dd><a href="https://github.com/Dera219/grammardiff">github.com/Dera219/grammardiff</a> · <a href="https://pypi.org/project/grammardiff/">pypi.org/project/grammardiff</a></dd>
+          <dt>settled</dt><dd>Dec 2026</dd>
         </dl>
       </div>
     </details>
@@ -312,7 +342,7 @@ footer { margin-top: 44px; font: 12px/1.7 var(--mono); color: var(--muted); }
 
 <footer>
   settlement sources: public repos and public posts linked above<br>
-  TESTS = 839 + 410 + 293 + 285 + 189 across five repos · updated December 2026<br>
+  TESTS = 839 + 410 + 293 + 285 + 189 + 20 + 5 across seven repos · updated December 2026<br>
   conyebu@terpmail.umd.edu
 </footer>
 
